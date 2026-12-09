@@ -1,5 +1,7 @@
 # Vision-Based Precision Landing System for Quadrotor UAVs
 
+[![CI](https://github.com/ansu647/vision-precision-landing-uav/actions/workflows/ci.yml/badge.svg)](https://github.com/ansu647/vision-precision-landing-uav/actions/workflows/ci.yml)
+
 An offline OpenCV learning prototype for quadrotor landing assistance that detects ArUco fiducial markers in still images and recorded videos and estimates calibrated 6-DoF relative pose.
 
 ---
