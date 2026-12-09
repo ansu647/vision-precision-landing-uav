@@ -35,3 +35,4 @@
   - `POST /api/analyze` (multipart PNG upload): `200 OK` (`1.59 s` round-trip, `125.58 ms` processing)
   - Pre-decode decompression bomb guard (`25000×25000` PNG header): `200`, `IMAGE_READ_ERROR` rejected before pixel decode.
 - Updated `README.md` with verified Render Free URL, plan details, deployment date (`2026-12-09`), and cold-start/storage notes.
+- Authorized GitHub `workflow` OAuth scope, activated `.github/workflows/ci.yml` on `main`, and verified GitHub Actions CI.
