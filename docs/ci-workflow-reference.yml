@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  backend-and-frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Run Ruff lint
+        run: ruff check src tests
+
+      - name: Run Mypy type check
+        run: mypy src
+
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install frontend dependencies and build dist
+        working-directory: frontend
+        run: npm ci && npm run build
+
+      - name: Run Pytest suite (including SPA serving tests)
+        run: pytest -v
+
+      - name: Run deterministic synthetic evaluation sanity check
+        run: python -m src.vision.cli evaluate --report-out /tmp/eval_report.json

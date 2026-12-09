@@ -1,0 +1,2201 @@
+{
+  "dataset_label": "Synthetic ArUco Test Suite",
+  "source_type": "synthetic",
+  "calibration_file": "calibration_synthetic_960x720.json",
+  "dictionary_name": "DICT_4X4_50",
+  "target_marker_id": 0,
+  "marker_size_m": 0.15,
+  "samples": [
+    {
+      "id": "clear_center",
+      "title": "Clear Center Marker (Synthetic)",
+      "filename": "sample_clear_center.png",
+      "description": "Centered synthetic ArUco marker at 1.20 m nadir view under nominal lighting.",
+      "category": "clear_visible",
+      "source_type": "synthetic",
+      "attribution": "Programmatically generated with OpenCV cv2.aruco + cv2.projectPoints",
+      "dictionary_name": "DICT_4X4_50",
+      "target_marker_id": 0,
+      "marker_size_m": 0.15,
+      "expect_detected": true,
+      "ground_truth": {
+        "rvec_gt_rad": [
+          3.1416,
+          0.0,
+          0.0
+        ],
+        "tvec_gt_m": [
+          0.0,
+          0.0,
+          1.2
+        ],
+        "range_gt_m": 1.2,
+        "projected_corners_px": [
+          [
+            430.0,
+            310.0
+          ],
+          [
+            530.0,
+            310.0
+          ],
+          [
+            530.0,
+            410.0
+          ],
+          [
+            430.0,
+            410.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "angled_offset",
+      "title": "Angled & Lateral Offset (Synthetic)",
+      "filename": "sample_angled_offset.png",
+      "description": "Marker shifted laterally (+0.24 m X, -0.11 m Y) and tilted (roll=10, pitch=-16, yaw=22 deg).",
+      "category": "varied_pose_size",
+      "source_type": "synthetic",
+      "attribution": "Programmatically generated with OpenCV cv2.aruco + cv2.projectPoints",
+      "dictionary_name": "DICT_4X4_50",
+      "target_marker_id": 0,
+      "marker_size_m": 0.15,
+      "expect_detected": true,
+      "ground_truth": {
+        "rvec_gt_rad": [
+          -2.8373,
+          -0.5878,
+          -0.3513
+        ],
+        "tvec_gt_m": [
+          0.24,
+          -0.11,
+          1.4
+        ],
+        "range_gt_m": 1.4247,
+        "projected_corners_px": [
+          [
+            599.49,
+            240.51
+          ],
+          [
+            671.93,
+            274.71
+          ],
+          [
+            633.98,
+            351.15
+          ],
+          [
+            561.71,
+            319.84
+          ]
+        ]
+      }
+    },
+    {
+      "id": "small_far",
+      "title": "Distant Small Apparent Size (Synthetic)",
+      "filename": "sample_small_far.png",
+      "description": "Marker at 2.80 m range off-center, testing small apparent pixel size.",
+      "category": "varied_pose_size",
+      "source_type": "synthetic",
+      "attribution": "Programmatically generated with OpenCV cv2.aruco + cv2.projectPoints",
+      "dictionary_name": "DICT_4X4_50",
+      "target_marker_id": 0,
+      "marker_size_m": 0.15,
+      "expect_detected": true,
+      "ground_truth": {
+        "rvec_gt_rad": [
+          3.0621,
+          -0.3162,
+          -0.1717
+        ],
+        "tvec_gt_m": [
+          -0.38,
+          0.22,
+          2.8
+        ],
+        "range_gt_m": 2.8342,
+        "projected_corners_px": [
+          [
+            346.91,
+            406.13
+          ],
+          [
+            387.9,
+            397.52
+          ],
+          [
+            396.18,
+            439.74
+          ],
+          [
+            354.99,
+            448.15
+          ]
+        ]
+      }
+    },
+    {
+      "id": "low_light_blur",
+      "title": "Low Light & Motion Blur (Synthetic)",
+      "filename": "sample_low_light_blur.png",
+      "description": "Darkened frame (0.28x brightness) with Gaussian blur (sigma=2.4) to exercise quality warnings.",
+      "category": "lighting_blur",
+      "source_type": "synthetic",
+      "attribution": "Programmatically generated with OpenCV cv2.aruco + cv2.projectPoints",
+      "dictionary_name": "DICT_4X4_50",
+      "target_marker_id": 0,
+      "marker_size_m": 0.15,
+      "expect_detected": true,
+      "ground_truth": {
+        "rvec_gt_rad": [
+          -3.0751,
+          -0.2179,
+          -0.1018
+        ],
+        "tvec_gt_m": [
+          0.08,
+          0.05,
+          1.35
+        ],
+        "range_gt_m": 1.3533,
+        "projected_corners_px": [
+          [
+            489.91,
+            339.39
+          ],
+          [
+            577.55,
+            351.88
+          ],
+          [
+            564.4,
+            439.19
+          ],
+          [
+            477.16,
+            427.45
+          ]
+        ]
+      }
+    },
+    {
+      "id": "partial_occlusion",
+      "title": "Partial Occlusion Failure Case (Synthetic)",
+      "filename": "sample_partial_occlusion.png",
+      "description": "Opaque obstacle covers one corner/edge of the ArUco marker to demonstrate missed detection.",
+      "category": "occlusion",
+      "source_type": "synthetic",
+      "attribution": "Programmatically generated with OpenCV cv2.aruco + cv2.projectPoints",
+      "dictionary_name": "DICT_4X4_50",
+      "target_marker_id": 0,
+      "marker_size_m": 0.15,
+      "expect_detected": false,
+      "ground_truth": {
+        "rvec_gt_rad": [
+          3.1386,
+          0.137,
+          0.0
+        ],
+        "tvec_gt_m": [
+          0.0,
+          0.0,
+          1.15
+        ],
+        "range_gt_m": 1.15,
+        "projected_corners_px": [
+          [
+            432.57,
+            303.48
+          ],
+          [
+            536.52,
+            312.57
+          ],
+          [
+            527.43,
+            416.52
+          ],
+          [
+            423.48,
+            407.43
+          ]
+        ]
+      }
+    },
+    {
+      "id": "no_marker",
+      "title": "No Marker Background (Synthetic)",
+      "filename": "sample_no_marker.png",
+      "description": "Landing pad concrete texture with no ArUco marker present (negative control).",
+      "category": "no_marker",
+      "source_type": "synthetic",
+      "attribution": "Programmatically generated with OpenCV cv2.aruco + cv2.projectPoints",
+      "dictionary_name": "DICT_4X4_50",
+      "target_marker_id": 0,
+      "marker_size_m": 0.15,
+      "expect_detected": false,
+      "ground_truth": null
+    }
+  ],
+  "video": {
+    "filename": "sample_approach.mp4",
+    "fps": 24.0,
+    "total_frames": 60,
+    "frames": [
+      {
+        "frame_index": 0,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0185,
+            -0.4828,
+            -0.1151
+          ],
+          "tvec_gt_m": [
+            0.28,
+            -0.16,
+            2.4
+          ],
+          "range_gt_m": 2.4216,
+          "projected_corners_px": [
+            [
+              557.88,
+              274.88
+            ],
+            [
+              604.8,
+              290.73
+            ],
+            [
+              588.64,
+              338.14
+            ],
+            [
+              541.83,
+              322.62
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 1,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0215,
+            -0.4749,
+            -0.1136
+          ],
+          "tvec_gt_m": [
+            0.2753,
+            -0.1573,
+            2.372
+          ],
+          "range_gt_m": 2.3931,
+          "projected_corners_px": [
+            [
+              557.01,
+              274.88
+            ],
+            [
+              604.59,
+              290.65
+            ],
+            [
+              588.5,
+              338.71
+            ],
+            [
+              541.05,
+              323.27
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 2,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0244,
+            -0.4669,
+            -0.112
+          ],
+          "tvec_gt_m": [
+            0.2705,
+            -0.1546,
+            2.3441
+          ],
+          "range_gt_m": 2.3647,
+          "projected_corners_px": [
+            [
+              556.12,
+              274.88
+            ],
+            [
+              604.36,
+              290.58
+            ],
+            [
+              588.36,
+              339.3
+            ],
+            [
+              540.24,
+              323.93
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 3,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0272,
+            -0.459,
+            -0.1104
+          ],
+          "tvec_gt_m": [
+            0.2658,
+            -0.1519,
+            2.3161
+          ],
+          "range_gt_m": 2.3362,
+          "projected_corners_px": [
+            [
+              555.21,
+              274.88
+            ],
+            [
+              604.14,
+              290.5
+            ],
+            [
+              588.22,
+              339.89
+            ],
+            [
+              539.42,
+              324.61
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 4,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0301,
+            -0.451,
+            -0.1088
+          ],
+          "tvec_gt_m": [
+            0.261,
+            -0.1492,
+            2.2881
+          ],
+          "range_gt_m": 2.3078,
+          "projected_corners_px": [
+            [
+              554.28,
+              274.89
+            ],
+            [
+              603.9,
+              290.42
+            ],
+            [
+              588.08,
+              340.5
+            ],
+            [
+              538.58,
+              325.3
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 5,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0329,
+            -0.443,
+            -0.1072
+          ],
+          "tvec_gt_m": [
+            0.2563,
+            -0.1464,
+            2.2602
+          ],
+          "range_gt_m": 2.2794,
+          "projected_corners_px": [
+            [
+              553.32,
+              274.89
+            ],
+            [
+              603.66,
+              290.34
+            ],
+            [
+              587.93,
+              341.13
+            ],
+            [
+              537.72,
+              326.01
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 6,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0357,
+            -0.435,
+            -0.1055
+          ],
+          "tvec_gt_m": [
+            0.2515,
+            -0.1437,
+            2.2322
+          ],
+          "range_gt_m": 2.2509,
+          "projected_corners_px": [
+            [
+              552.35,
+              274.9
+            ],
+            [
+              603.41,
+              290.26
+            ],
+            [
+              587.77,
+              341.77
+            ],
+            [
+              536.84,
+              326.74
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 7,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0385,
+            -0.427,
+            -0.1039
+          ],
+          "tvec_gt_m": [
+            0.2468,
+            -0.141,
+            2.2042
+          ],
+          "range_gt_m": 2.2225,
+          "projected_corners_px": [
+            [
+              551.35,
+              274.9
+            ],
+            [
+              603.16,
+              290.18
+            ],
+            [
+              587.62,
+              342.42
+            ],
+            [
+              535.94,
+              327.48
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 8,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0412,
+            -0.419,
+            -0.1022
+          ],
+          "tvec_gt_m": [
+            0.242,
+            -0.1383,
+            2.1763
+          ],
+          "range_gt_m": 2.1941,
+          "projected_corners_px": [
+            [
+              550.32,
+              274.91
+            ],
+            [
+              602.89,
+              290.09
+            ],
+            [
+              587.45,
+              343.09
+            ],
+            [
+              535.01,
+              328.25
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 9,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0439,
+            -0.411,
+            -0.1006
+          ],
+          "tvec_gt_m": [
+            0.2373,
+            -0.1356,
+            2.1483
+          ],
+          "range_gt_m": 2.1656,
+          "projected_corners_px": [
+            [
+              549.27,
+              274.92
+            ],
+            [
+              602.62,
+              290.01
+            ],
+            [
+              587.28,
+              343.78
+            ],
+            [
+              534.07,
+              329.03
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 10,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0466,
+            -0.403,
+            -0.0989
+          ],
+          "tvec_gt_m": [
+            0.2325,
+            -0.1329,
+            2.1203
+          ],
+          "range_gt_m": 2.1372,
+          "projected_corners_px": [
+            [
+              548.19,
+              274.93
+            ],
+            [
+              602.34,
+              289.92
+            ],
+            [
+              587.11,
+              344.48
+            ],
+            [
+              533.1,
+              329.83
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 11,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0492,
+            -0.3949,
+            -0.0972
+          ],
+          "tvec_gt_m": [
+            0.2278,
+            -0.1302,
+            2.0924
+          ],
+          "range_gt_m": 2.1088,
+          "projected_corners_px": [
+            [
+              547.08,
+              274.94
+            ],
+            [
+              602.06,
+              289.83
+            ],
+            [
+              586.93,
+              345.2
+            ],
+            [
+              532.1,
+              330.65
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 12,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0519,
+            -0.3869,
+            -0.0955
+          ],
+          "tvec_gt_m": [
+            0.2231,
+            -0.1275,
+            2.0644
+          ],
+          "range_gt_m": 2.0803,
+          "projected_corners_px": [
+            [
+              545.94,
+              274.95
+            ],
+            [
+              601.76,
+              289.74
+            ],
+            [
+              586.75,
+              345.94
+            ],
+            [
+              531.08,
+              331.5
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 13,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0545,
+            -0.3788,
+            -0.0937
+          ],
+          "tvec_gt_m": [
+            0.2183,
+            -0.1247,
+            2.0364
+          ],
+          "range_gt_m": 2.0519,
+          "projected_corners_px": [
+            [
+              544.77,
+              274.97
+            ],
+            [
+              601.46,
+              289.64
+            ],
+            [
+              586.56,
+              346.7
+            ],
+            [
+              530.03,
+              332.37
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 14,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.057,
+            -0.3708,
+            -0.092
+          ],
+          "tvec_gt_m": [
+            0.2136,
+            -0.122,
+            2.0085
+          ],
+          "range_gt_m": 2.0235,
+          "projected_corners_px": [
+            [
+              543.57,
+              274.98
+            ],
+            [
+              601.14,
+              289.55
+            ],
+            [
+              586.36,
+              347.48
+            ],
+            [
+              528.95,
+              333.26
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 15,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0596,
+            -0.3627,
+            -0.0902
+          ],
+          "tvec_gt_m": [
+            0.2088,
+            -0.1193,
+            1.9805
+          ],
+          "range_gt_m": 1.9951,
+          "projected_corners_px": [
+            [
+              542.34,
+              275.0
+            ],
+            [
+              600.82,
+              289.45
+            ],
+            [
+              586.16,
+              348.28
+            ],
+            [
+              527.84,
+              334.17
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 16,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0621,
+            -0.3546,
+            -0.0885
+          ],
+          "tvec_gt_m": [
+            0.2041,
+            -0.1166,
+            1.9525
+          ],
+          "range_gt_m": 1.9666,
+          "projected_corners_px": [
+            [
+              541.07,
+              275.02
+            ],
+            [
+              600.48,
+              289.35
+            ],
+            [
+              585.95,
+              349.1
+            ],
+            [
+              526.71,
+              335.12
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 17,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0646,
+            -0.3465,
+            -0.0867
+          ],
+          "tvec_gt_m": [
+            0.1993,
+            -0.1139,
+            1.9246
+          ],
+          "range_gt_m": 1.9382,
+          "projected_corners_px": [
+            [
+              539.77,
+              275.04
+            ],
+            [
+              600.13,
+              289.25
+            ],
+            [
+              585.73,
+              349.94
+            ],
+            [
+              525.54,
+              336.08
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 18,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.067,
+            -0.3384,
+            -0.0849
+          ],
+          "tvec_gt_m": [
+            0.1946,
+            -0.1112,
+            1.8966
+          ],
+          "range_gt_m": 1.9098,
+          "projected_corners_px": [
+            [
+              538.43,
+              275.07
+            ],
+            [
+              599.78,
+              289.15
+            ],
+            [
+              585.51,
+              350.81
+            ],
+            [
+              524.33,
+              337.08
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 19,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0694,
+            -0.3303,
+            -0.0831
+          ],
+          "tvec_gt_m": [
+            0.1898,
+            -0.1085,
+            1.8686
+          ],
+          "range_gt_m": 1.8814,
+          "projected_corners_px": [
+            [
+              537.05,
+              275.09
+            ],
+            [
+              599.41,
+              289.04
+            ],
+            [
+              585.28,
+              351.7
+            ],
+            [
+              523.09,
+              338.1
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 20,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0718,
+            -0.3222,
+            -0.0812
+          ],
+          "tvec_gt_m": [
+            0.1851,
+            -0.1058,
+            1.8407
+          ],
+          "range_gt_m": 1.853,
+          "projected_corners_px": [
+            [
+              535.63,
+              275.12
+            ],
+            [
+              599.03,
+              288.93
+            ],
+            [
+              585.04,
+              352.62
+            ],
+            [
+              521.82,
+              339.16
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 21,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0742,
+            -0.314,
+            -0.0794
+          ],
+          "tvec_gt_m": [
+            0.1803,
+            -0.1031,
+            1.8127
+          ],
+          "range_gt_m": 1.8246,
+          "projected_corners_px": [
+            [
+              534.17,
+              275.15
+            ],
+            [
+              598.63,
+              288.82
+            ],
+            [
+              584.8,
+              353.56
+            ],
+            [
+              520.51,
+              340.25
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 22,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0765,
+            -0.3059,
+            -0.0776
+          ],
+          "tvec_gt_m": [
+            0.1756,
+            -0.1003,
+            1.7847
+          ],
+          "range_gt_m": 1.7962,
+          "projected_corners_px": [
+            [
+              532.66,
+              275.18
+            ],
+            [
+              598.23,
+              288.71
+            ],
+            [
+              584.54,
+              354.54
+            ],
+            [
+              519.15,
+              341.36
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 23,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0788,
+            -0.2978,
+            -0.0757
+          ],
+          "tvec_gt_m": [
+            0.1708,
+            -0.0976,
+            1.7568
+          ],
+          "range_gt_m": 1.7678,
+          "projected_corners_px": [
+            [
+              531.11,
+              275.22
+            ],
+            [
+              597.8,
+              288.59
+            ],
+            [
+              584.28,
+              355.54
+            ],
+            [
+              517.76,
+              342.52
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 24,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0811,
+            -0.2896,
+            -0.0738
+          ],
+          "tvec_gt_m": [
+            0.1661,
+            -0.0949,
+            1.7288
+          ],
+          "range_gt_m": 1.7394,
+          "projected_corners_px": [
+            [
+              529.5,
+              275.25
+            ],
+            [
+              597.37,
+              288.47
+            ],
+            [
+              584.0,
+              356.58
+            ],
+            [
+              516.32,
+              343.71
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 25,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0833,
+            -0.2814,
+            -0.0719
+          ],
+          "tvec_gt_m": [
+            0.1614,
+            -0.0922,
+            1.7008
+          ],
+          "range_gt_m": 1.711,
+          "projected_corners_px": [
+            [
+              527.85,
+              275.29
+            ],
+            [
+              596.92,
+              288.35
+            ],
+            [
+              583.72,
+              357.64
+            ],
+            [
+              514.84,
+              344.94
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 26,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0856,
+            -0.2733,
+            -0.07
+          ],
+          "tvec_gt_m": [
+            0.1566,
+            -0.0895,
+            1.6729
+          ],
+          "range_gt_m": 1.6826,
+          "projected_corners_px": [
+            [
+              526.14,
+              275.33
+            ],
+            [
+              596.45,
+              288.22
+            ],
+            [
+              583.43,
+              358.75
+            ],
+            [
+              513.3,
+              346.21
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 27,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0877,
+            -0.2651,
+            -0.0681
+          ],
+          "tvec_gt_m": [
+            0.1519,
+            -0.0868,
+            1.6449
+          ],
+          "range_gt_m": 1.6542,
+          "projected_corners_px": [
+            [
+              524.37,
+              275.38
+            ],
+            [
+              595.96,
+              288.09
+            ],
+            [
+              583.12,
+              359.88
+            ],
+            [
+              511.72,
+              347.52
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 28,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0899,
+            -0.2569,
+            -0.0662
+          ],
+          "tvec_gt_m": [
+            0.1471,
+            -0.0841,
+            1.6169
+          ],
+          "range_gt_m": 1.6258,
+          "projected_corners_px": [
+            [
+              522.54,
+              275.42
+            ],
+            [
+              595.46,
+              287.96
+            ],
+            [
+              582.8,
+              361.06
+            ],
+            [
+              510.08,
+              348.88
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 29,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.092,
+            -0.2487,
+            -0.0642
+          ],
+          "tvec_gt_m": [
+            0.1424,
+            -0.0814,
+            1.589
+          ],
+          "range_gt_m": 1.5974,
+          "projected_corners_px": [
+            [
+              520.65,
+              275.47
+            ],
+            [
+              594.94,
+              287.82
+            ],
+            [
+              582.48,
+              362.28
+            ],
+            [
+              508.39,
+              350.28
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 30,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0941,
+            -0.2405,
+            -0.0623
+          ],
+          "tvec_gt_m": [
+            0.1376,
+            -0.0786,
+            1.561
+          ],
+          "range_gt_m": 1.569,
+          "projected_corners_px": [
+            [
+              518.7,
+              275.53
+            ],
+            [
+              594.39,
+              287.68
+            ],
+            [
+              582.13,
+              363.54
+            ],
+            [
+              506.63,
+              351.73
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 31,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0962,
+            -0.2323,
+            -0.0603
+          ],
+          "tvec_gt_m": [
+            0.1329,
+            -0.0759,
+            1.5331
+          ],
+          "range_gt_m": 1.5407,
+          "projected_corners_px": [
+            [
+              516.67,
+              275.59
+            ],
+            [
+              593.83,
+              287.54
+            ],
+            [
+              581.78,
+              364.84
+            ],
+            [
+              504.82,
+              353.24
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 32,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.0982,
+            -0.2241,
+            -0.0583
+          ],
+          "tvec_gt_m": [
+            0.1281,
+            -0.0732,
+            1.5051
+          ],
+          "range_gt_m": 1.5123,
+          "projected_corners_px": [
+            [
+              514.57,
+              275.65
+            ],
+            [
+              593.24,
+              287.39
+            ],
+            [
+              581.41,
+              366.19
+            ],
+            [
+              502.94,
+              354.8
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 33,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1002,
+            -0.2159,
+            -0.0563
+          ],
+          "tvec_gt_m": [
+            0.1234,
+            -0.0705,
+            1.4771
+          ],
+          "range_gt_m": 1.4839,
+          "projected_corners_px": [
+            [
+              512.39,
+              275.71
+            ],
+            [
+              592.63,
+              287.24
+            ],
+            [
+              581.02,
+              367.59
+            ],
+            [
+              500.98,
+              356.42
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 34,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1022,
+            -0.2076,
+            -0.0543
+          ],
+          "tvec_gt_m": [
+            0.1186,
+            -0.0678,
+            1.4492
+          ],
+          "range_gt_m": 1.4556,
+          "projected_corners_px": [
+            [
+              510.13,
+              275.78
+            ],
+            [
+              592.0,
+              287.08
+            ],
+            [
+              580.62,
+              369.05
+            ],
+            [
+              498.96,
+              358.09
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 35,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1042,
+            -0.1994,
+            -0.0523
+          ],
+          "tvec_gt_m": [
+            0.1139,
+            -0.0651,
+            1.4212
+          ],
+          "range_gt_m": 1.4272,
+          "projected_corners_px": [
+            [
+              507.78,
+              275.85
+            ],
+            [
+              591.34,
+              286.92
+            ],
+            [
+              580.2,
+              370.56
+            ],
+            [
+              496.85,
+              359.84
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 36,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1061,
+            -0.1912,
+            -0.0502
+          ],
+          "tvec_gt_m": [
+            0.1092,
+            -0.0624,
+            1.3932
+          ],
+          "range_gt_m": 1.3989,
+          "projected_corners_px": [
+            [
+              505.34,
+              275.93
+            ],
+            [
+              590.65,
+              286.75
+            ],
+            [
+              579.77,
+              372.13
+            ],
+            [
+              494.66,
+              361.65
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 37,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.108,
+            -0.1829,
+            -0.0482
+          ],
+          "tvec_gt_m": [
+            0.1044,
+            -0.0597,
+            1.3653
+          ],
+          "range_gt_m": 1.3705,
+          "projected_corners_px": [
+            [
+              502.8,
+              276.01
+            ],
+            [
+              589.94,
+              286.57
+            ],
+            [
+              579.31,
+              373.76
+            ],
+            [
+              492.39,
+              363.54
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 38,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1098,
+            -0.1747,
+            -0.0461
+          ],
+          "tvec_gt_m": [
+            0.0997,
+            -0.0569,
+            1.3373
+          ],
+          "range_gt_m": 1.3422,
+          "projected_corners_px": [
+            [
+              500.16,
+              276.1
+            ],
+            [
+              589.19,
+              286.39
+            ],
+            [
+              578.84,
+              375.46
+            ],
+            [
+              490.02,
+              365.5
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 39,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1116,
+            -0.1664,
+            -0.0441
+          ],
+          "tvec_gt_m": [
+            0.0949,
+            -0.0542,
+            1.3093
+          ],
+          "range_gt_m": 1.3139,
+          "projected_corners_px": [
+            [
+              497.4,
+              276.19
+            ],
+            [
+              588.4,
+              286.21
+            ],
+            [
+              578.34,
+              377.23
+            ],
+            [
+              487.55,
+              367.54
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 40,
+        "expect_detected": false,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1134,
+            -0.1581,
+            -0.042
+          ],
+          "tvec_gt_m": [
+            0.0902,
+            -0.0515,
+            1.2814
+          ],
+          "range_gt_m": 1.2856,
+          "projected_corners_px": [
+            [
+              494.53,
+              276.28
+            ],
+            [
+              587.59,
+              286.01
+            ],
+            [
+              577.82,
+              379.07
+            ],
+            [
+              484.97,
+              369.68
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 41,
+        "expect_detected": false,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1152,
+            -0.1498,
+            -0.0399
+          ],
+          "tvec_gt_m": [
+            0.0854,
+            -0.0488,
+            1.2534
+          ],
+          "range_gt_m": 1.2572,
+          "projected_corners_px": [
+            [
+              491.53,
+              276.39
+            ],
+            [
+              586.73,
+              285.81
+            ],
+            [
+              577.27,
+              381.0
+            ],
+            [
+              482.28,
+              371.91
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 42,
+        "expect_detected": false,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1169,
+            -0.1416,
+            -0.0378
+          ],
+          "tvec_gt_m": [
+            0.0807,
+            -0.0461,
+            1.2254
+          ],
+          "range_gt_m": 1.2289,
+          "projected_corners_px": [
+            [
+              488.4,
+              276.5
+            ],
+            [
+              585.83,
+              285.6
+            ],
+            [
+              576.7,
+              383.01
+            ],
+            [
+              479.47,
+              374.23
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 43,
+        "expect_detected": false,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1186,
+            -0.1333,
+            -0.0356
+          ],
+          "tvec_gt_m": [
+            0.0759,
+            -0.0434,
+            1.1975
+          ],
+          "range_gt_m": 1.2006,
+          "projected_corners_px": [
+            [
+              485.12,
+              276.61
+            ],
+            [
+              584.89,
+              285.38
+            ],
+            [
+              576.1,
+              385.12
+            ],
+            [
+              476.53,
+              376.67
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 44,
+        "expect_detected": false,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1203,
+            -0.125,
+            -0.0335
+          ],
+          "tvec_gt_m": [
+            0.0712,
+            -0.0407,
+            1.1695
+          ],
+          "range_gt_m": 1.1724,
+          "projected_corners_px": [
+            [
+              481.68,
+              276.74
+            ],
+            [
+              583.91,
+              285.16
+            ],
+            [
+              575.47,
+              387.33
+            ],
+            [
+              473.45,
+              379.22
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 45,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1219,
+            -0.1167,
+            -0.0314
+          ],
+          "tvec_gt_m": [
+            0.0664,
+            -0.038,
+            1.1415
+          ],
+          "range_gt_m": 1.1441,
+          "projected_corners_px": [
+            [
+              478.09,
+              276.87
+            ],
+            [
+              582.87,
+              284.92
+            ],
+            [
+              574.8,
+              389.64
+            ],
+            [
+              470.22,
+              381.89
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 46,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1235,
+            -0.1084,
+            -0.0292
+          ],
+          "tvec_gt_m": [
+            0.0617,
+            -0.0353,
+            1.1136
+          ],
+          "range_gt_m": 1.1158,
+          "projected_corners_px": [
+            [
+              474.31,
+              277.01
+            ],
+            [
+              581.78,
+              284.67
+            ],
+            [
+              574.1,
+              392.07
+            ],
+            [
+              466.83,
+              384.7
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 47,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1251,
+            -0.1001,
+            -0.027
+          ],
+          "tvec_gt_m": [
+            0.0569,
+            -0.0325,
+            1.0856
+          ],
+          "range_gt_m": 1.0876,
+          "projected_corners_px": [
+            [
+              470.34,
+              277.16
+            ],
+            [
+              580.63,
+              284.42
+            ],
+            [
+              573.37,
+              394.62
+            ],
+            [
+              463.27,
+              387.65
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 48,
+        "expect_detected": false,
+        "ground_truth": null
+      },
+      {
+        "frame_index": 49,
+        "expect_detected": false,
+        "ground_truth": null
+      },
+      {
+        "frame_index": 50,
+        "expect_detected": false,
+        "ground_truth": null
+      },
+      {
+        "frame_index": 51,
+        "expect_detected": false,
+        "ground_truth": null
+      },
+      {
+        "frame_index": 52,
+        "expect_detected": false,
+        "ground_truth": null
+      },
+      {
+        "frame_index": 53,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1339,
+            -0.0501,
+            -0.0137
+          ],
+          "tvec_gt_m": [
+            0.0285,
+            -0.0163,
+            0.9178
+          ],
+          "range_gt_m": 0.9184,
+          "projected_corners_px": [
+            [
+              441.52,
+              278.28
+            ],
+            [
+              572.24,
+              282.58
+            ],
+            [
+              567.95,
+              413.17
+            ],
+            [
+              437.38,
+              409.07
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 54,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1353,
+            -0.0418,
+            -0.0115
+          ],
+          "tvec_gt_m": [
+            0.0237,
+            -0.0136,
+            0.8898
+          ],
+          "range_gt_m": 0.8903,
+          "projected_corners_px": [
+            [
+              435.68,
+              278.52
+            ],
+            [
+              570.52,
+              282.21
+            ],
+            [
+              566.84,
+              416.94
+            ],
+            [
+              432.13,
+              413.42
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 55,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1366,
+            -0.0334,
+            -0.0092
+          ],
+          "tvec_gt_m": [
+            0.019,
+            -0.0108,
+            0.8619
+          ],
+          "range_gt_m": 0.8621,
+          "projected_corners_px": [
+            [
+              429.46,
+              278.77
+            ],
+            [
+              568.7,
+              281.82
+            ],
+            [
+              565.66,
+              420.96
+            ],
+            [
+              426.53,
+              418.05
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 56,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1379,
+            -0.0251,
+            -0.0069
+          ],
+          "tvec_gt_m": [
+            0.0142,
+            -0.0081,
+            0.8339
+          ],
+          "range_gt_m": 0.8341,
+          "projected_corners_px": [
+            [
+              422.83,
+              279.05
+            ],
+            [
+              566.74,
+              281.41
+            ],
+            [
+              564.39,
+              425.24
+            ],
+            [
+              420.56,
+              422.99
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 57,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1392,
+            -0.0167,
+            -0.0046
+          ],
+          "tvec_gt_m": [
+            0.0095,
+            -0.0054,
+            0.8059
+          ],
+          "range_gt_m": 0.806,
+          "projected_corners_px": [
+            [
+              415.74,
+              279.34
+            ],
+            [
+              564.65,
+              280.97
+            ],
+            [
+              563.03,
+              429.82
+            ],
+            [
+              414.18,
+              428.27
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 58,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            -3.1404,
+            -0.0084,
+            -0.0023
+          ],
+          "tvec_gt_m": [
+            0.0047,
+            -0.0027,
+            0.778
+          ],
+          "range_gt_m": 0.778,
+          "projected_corners_px": [
+            [
+              408.15,
+              279.66
+            ],
+            [
+              562.41,
+              280.5
+            ],
+            [
+              561.57,
+              434.73
+            ],
+            [
+              407.34,
+              433.93
+            ]
+          ]
+        }
+      },
+      {
+        "frame_index": 59,
+        "expect_detected": true,
+        "ground_truth": {
+          "rvec_gt_rad": [
+            3.1416,
+            0.0,
+            0.0
+          ],
+          "tvec_gt_m": [
+            0.0,
+            -0.0,
+            0.75
+          ],
+          "range_gt_m": 0.75,
+          "projected_corners_px": [
+            [
+              400.0,
+              280.0
+            ],
+            [
+              560.0,
+              280.0
+            ],
+            [
+              560.0,
+              440.0
+            ],
+            [
+              400.0,
+              440.0
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

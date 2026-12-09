@@ -1,0 +1,140 @@
+{
+  "dataset_type": "synthetic (programmatically generated)",
+  "still_images": {
+    "total": 6,
+    "expected_visible": 4,
+    "detected_total": 4,
+    "true_positives": 4,
+    "false_positives": 0,
+    "mean_translation_error_m": 0.0095,
+    "cases": [
+      {
+        "id": "clear_center",
+        "category": "clear_visible",
+        "expect_detected": true,
+        "detected": true,
+        "status": "DETECTED_CALIBRATED",
+        "tvec_est_m": [
+          -0.0007,
+          -0.0008,
+          1.2014
+        ],
+        "tvec_gt_m": [
+          0.0,
+          0.0,
+          1.2
+        ],
+        "translation_error_m": 0.0018,
+        "reprojection_error_px": 0.001,
+        "processing_ms": 4.1,
+        "warnings": []
+      },
+      {
+        "id": "angled_offset",
+        "category": "varied_pose_size",
+        "expect_detected": true,
+        "detected": true,
+        "status": "DETECTED_CALIBRATED",
+        "tvec_est_m": [
+          0.2406,
+          -0.1105,
+          1.4051
+        ],
+        "tvec_gt_m": [
+          0.24,
+          -0.11,
+          1.4
+        ],
+        "translation_error_m": 0.0052,
+        "reprojection_error_px": 0.079,
+        "processing_ms": 3.21,
+        "warnings": []
+      },
+      {
+        "id": "small_far",
+        "category": "varied_pose_size",
+        "expect_detected": true,
+        "detected": true,
+        "status": "DETECTED_CALIBRATED",
+        "tvec_est_m": [
+          -0.3798,
+          0.2181,
+          2.7858
+        ],
+        "tvec_gt_m": [
+          -0.38,
+          0.22,
+          2.8
+        ],
+        "translation_error_m": 0.0143,
+        "reprojection_error_px": 0.335,
+        "processing_ms": 3.16,
+        "warnings": []
+      },
+      {
+        "id": "low_light_blur",
+        "category": "lighting_blur",
+        "expect_detected": true,
+        "detected": true,
+        "status": "DETECTED_CALIBRATED",
+        "tvec_est_m": [
+          0.0808,
+          0.0501,
+          1.3667
+        ],
+        "tvec_gt_m": [
+          0.08,
+          0.05,
+          1.35
+        ],
+        "translation_error_m": 0.0167,
+        "reprojection_error_px": 0.063,
+        "processing_ms": 2.7,
+        "warnings": [
+          "Image appears blurry (Laplacian variance=0.8).",
+          "Low illumination detected (mean brightness=18.9/255)."
+        ]
+      },
+      {
+        "id": "partial_occlusion",
+        "category": "occlusion",
+        "expect_detected": false,
+        "detected": false,
+        "status": "MARKER_NOT_FOUND",
+        "tvec_est_m": null,
+        "tvec_gt_m": [
+          0.0,
+          0.0,
+          1.15
+        ],
+        "translation_error_m": null,
+        "reprojection_error_px": null,
+        "processing_ms": 3.0,
+        "warnings": []
+      },
+      {
+        "id": "no_marker",
+        "category": "no_marker",
+        "expect_detected": false,
+        "detected": false,
+        "status": "MARKER_NOT_FOUND",
+        "tvec_est_m": null,
+        "tvec_gt_m": null,
+        "translation_error_m": null,
+        "reprojection_error_px": null,
+        "processing_ms": 3.05,
+        "warnings": []
+      }
+    ]
+  },
+  "synthetic_video": {
+    "filename": "sample_approach.mp4",
+    "processed_frames": 60,
+    "detected_target_frames": 50,
+    "calibrated_pose_frames": 50,
+    "not_found_frames": 10,
+    "mean_processing_ms": 3.07,
+    "mean_translation_error_m": 0.0095,
+    "max_translation_error_m": 0.0321
+  }
+}

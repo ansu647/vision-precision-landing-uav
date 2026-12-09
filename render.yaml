@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: vision-precision-landing-uav
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_MODE
+        value: public_demo
+      - key: MAX_UPLOAD_BYTES
+        value: "2097152"
+      - key: MAX_IMAGE_DIMENSION_PX
+        value: "1280"
+      - key: PROCESSING_TIMEOUT_SECONDS
+        value: "10"
+      - key: CORS_ORIGINS
+        value: ""
