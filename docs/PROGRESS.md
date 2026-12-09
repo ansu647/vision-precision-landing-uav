@@ -23,3 +23,15 @@
 - Rebuilt `frontend/src/` into modular components: `MetrologyHeader.tsx`, `TestConditionsBar.tsx` (grouped scenarios by purpose with `SYNTHETIC` tags), `OpticalStage.tsx` (dominant ~68% viewport with pixel coordinate rulers, `Side-by-Side` / `Overlay Only` / `Original Only` modes, and toggleable SVG vector reticle), `InspectorRail.tsx` (aligned tabular readouts, collapsible camera matrix `K` / distortion details, and strict pose omission when uncalibrated or undetected), and `ValidationBench.tsx` (synthetic ground-truth residual table + SVG bar chart in `mm` + coordinate frame diagrams).
 - Applied Unslop critique pass: switched `.workbench-grid` to `grid-template-areas` to eliminate desktop whitespace below the viewport while preserving mobile reading order, refined SVG corner reticle so 3D pose axes stay unobstructed, and re-captured `docs/screenshots/desktop-overview.png` and `docs/screenshots/mobile-detail.png`.
 - Verified `tsc -b && vite build` (`787ms`), `pytest -v` (`13 passed`), `ruff check src tests`, and `mypy src`.
+
+## Session 5 — GitHub Publication & Render Free Deployment Verification
+- Added MIT `LICENSE`, moved `.github/workflows/ci.yml` to `docs/ci-workflow-reference.yml` (Option B: `gh` OAuth token lacked `workflow` scope), created public GitHub repo `https://github.com/ansu647/vision-precision-landing-uav`, and pushed `main`.
+- Verified live Render Free Web Service at `https://vision-precision-landing-uav.onrender.com` (`APP_MODE=public_demo`, `OpenCV 4.12.0`):
+  - `GET /health`: `200 OK`
+  - `GET /` & `GET /inspection/deep-link`: `200 OK` (SPA serving verified in incognito headless Chrome)
+  - `GET /api/nonexistent`: `404` JSON
+  - `POST /api/samples/angled_offset/analyze`: `200 OK`, `DETECTED_CALIBRATED`, `tvec_m=[0.2406, -0.1105, 1.4051]`
+  - `POST /api/samples/clear_center/analyze` (uncalibrated): `200 OK`, `DETECTED_UNCALIBRATED`, `pose=None`
+  - `POST /api/analyze` (multipart PNG upload): `200 OK` (`1.59 s` round-trip, `125.58 ms` processing)
+  - Pre-decode decompression bomb guard (`25000×25000` PNG header): `200`, `IMAGE_READ_ERROR` rejected before pixel decode.
+- Updated `README.md` with verified Render Free URL, plan details, deployment date (`2026-12-09`), and cold-start/storage notes.

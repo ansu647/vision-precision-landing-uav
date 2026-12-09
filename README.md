@@ -6,8 +6,10 @@ An offline OpenCV learning prototype for quadrotor landing assistance that detec
 
 ## Live Demo
 
-**Demo:** Deployment pending  
-**Scope Notice:** This is an offline / recorded-image analysis and advisory research prototype—**not** a flight controller, **not** validated for flight, and **not** an arbitrary landing-pad object detector.
+- **Live URL:** https://vision-precision-landing-uav.onrender.com
+- **Hosting & Plan:** Render Free Web Service (`512 MB RAM / 0.1 CPU`, `APP_MODE=public_demo`, Docker same-origin FastAPI + React build, verified `2026-12-09`)
+- **Free-Tier Limitations:** Spins down after 15 minutes of inactivity (~30–60 s cold start on first wake); ephemeral filesystem (uploads decoded in memory, never persisted); video uploads disabled on the public tier (full video processing runs locally via CLI).
+- **Scope Notice:** This is an offline / recorded-image analysis and advisory research prototype—**not** a flight controller, **not** validated for flight, and **not** an arbitrary landing-pad object detector.
 
 ---
 
